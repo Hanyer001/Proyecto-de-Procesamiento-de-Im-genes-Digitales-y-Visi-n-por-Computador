@@ -2,6 +2,8 @@
 
 [Español](#español) | [English](#english)
 
+[Abrir en Google Colab / Open in Google Colab](https://colab.research.google.com/github/Hanyer001/Proyecto-de-Procesamiento-de-Im-genes-Digitales-y-Visi-n-por-Computador/blob/main/proyecto.ipynb)
+
 ## Español
 
 Estudio académico de **detección de infracciones por ausencia de casco de seguridad** mediante un detector YOLOv8n ajustado al conjunto de datos, YOLO-World de vocabulario abierto y los modelos de visión y lenguaje Florence-2 y Moondream2.
